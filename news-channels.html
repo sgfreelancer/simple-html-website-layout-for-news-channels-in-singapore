@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Singapore News Channel</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:Arial, sans-serif;
+    }
+
+    body{
+        background:#f4f4f4;
+        color:#222;
+    }
+
+    header{
+        background:#c40000;
+        color:white;
+        padding:20px 8%;
+    }
+
+    header h1{
+        font-size:32px;
+    }
+
+    nav{
+        background:#111;
+        padding:15px 8%;
+    }
+
+    nav ul{
+        list-style:none;
+        display:flex;
+        gap:25px;
+        flex-wrap:wrap;
+    }
+
+    nav a{
+        color:white;
+        text-decoration:none;
+        font-weight:bold;
+    }
+
+    .hero{
+        background:url('https://images.unsplash.com/photo-1504711434969-e33886168f5c') center/cover;
+        height:400px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        text-align:center;
+        color:white;
+        position:relative;
+    }
+
+    .hero::before{
+        content:"";
+        position:absolute;
+        width:100%;
+        height:100%;
+        background:rgba(0,0,0,0.5);
+    }
+
+    .hero-content{
+        position:relative;
+        z-index:1;
+    }
+
+    .hero h2{
+        font-size:48px;
+        margin-bottom:15px;
+    }
+
+    .hero p{
+        font-size:20px;
+    }
+
+    .container{
+        width:90%;
+        max-width:1200px;
+        margin:50px auto;
+    }
+
+    .section-title{
+        margin-bottom:25px;
+        font-size:32px;
+        color:#c40000;
+    }
+
+    .news-grid{
+        display:grid;
+        grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+        gap:25px;
+    }
+
+    .news-card{
+        background:white;
+        border-radius:10px;
+        overflow:hidden;
+        box-shadow:0 3px 10px rgba(0,0,0,0.1);
+        transition:0.3s;
+    }
+
+    .news-card:hover{
+        transform:translateY(-5px);
+    }
+
+    .news-card img{
+        width:100%;
+        height:200px;
+        object-fit:cover;
+    }
+
+    .news-content{
+        padding:20px;
+    }
+
+    .news-content h3{
+        margin-bottom:10px;
+    }
+
+    .news-content p{
+        color:#555;
+        line-height:1.6;
+    }
+
+    .live-section{
+        background:#111;
+        color:white;
+        padding:60px 8%;
+        text-align:center;
+        margin-top:50px;
+    }
+
+    .live-section h2{
+        font-size:36px;
+        margin-bottom:15px;
+    }
+
+    .btn{
+        display:inline-block;
+        margin-top:20px;
+        padding:12px 30px;
+        background:#c40000;
+        color:white;
+        text-decoration:none;
+        border-radius:5px;
+    }
+
+    footer{
+        background:#222;
+        color:#ccc;
+        text-align:center;
+        padding:20px;
+        margin-top:40px;
+    }
+
+    @media(max-width:768px){
+        .hero h2{
+            font-size:34px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Singapore News Channel</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Singapore</a></li>
+        <li><a href="#">World</a></li>
+        <li><a href="#">Politics</a></li>
+        <li><a href="#">Business</a></li>
+        <li><a href="#">Sports</a></li>
+        <li><a href="#">Technology</a></li>
+        <li><a href="#">Live TV</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>Breaking News Across Singapore</h2>
+        <p>Stay updated with the latest headlines, live reports and world news.</p>
+    </div>
+</section>
+
+<div class="container">
+
+    <h2 class="section-title">Top Stories</h2>
+
+    <div class="news-grid">
+
+        <div class="news-card">
+            <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a" alt="">
+            <div class="news-content">
+                <h3>Singapore Economy Updates</h3>
+                <p>Latest financial and business developments shaping Singapore’s future economy.</p>
+            </div>
+        </div>
+
+        <div class="news-card">
+            <img src="https://images.unsplash.com/photo-1494526585095-c41746248156" alt="">
+            <div class="news-content">
+                <h3>Politics & Government</h3>
+                <p>Daily updates on government policies, elections and parliamentary discussions.</p>
+            </div>
+        </div>
+
+        <div class="news-card">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3" alt="">
+            <div class="news-content">
+                <h3>Technology News</h3>
+                <p>Explore Singapore’s growing digital innovation and smart city initiatives.</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<section class="live-section">
+    <h2>Watch Live News Broadcast</h2>
+    <p>24/7 live coverage from Singapore and around the world.</p>
+    <a href="#" class="btn">Watch Live</a>
+</section>
+
+<footer>
+    <p>© 2026 Singapore News Channel. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
